@@ -299,8 +299,8 @@ window.ClinicApp.Store = (() => {
     };
   }
 
-  let state = loadState();
-
+  let state = null;
+state = loadState();
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
